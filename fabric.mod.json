@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "claudex",
+  "version": "${version}",
+  "name": "Claudex Helper",
+  "description": "Свой NPC-помощник: ходит за вами, дерётся и добывает ресурсы.",
+  "authors": ["Claude"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.claudex.ClaudexMain"],
+    "client": ["com.claudex.HelperClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
